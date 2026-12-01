@@ -121,12 +121,14 @@ alias g++='g++-13'
 alias python="python3"
 alias pip="pip3"
 # 目录跳转
+alias toicloud="cd ${ICLOUD_PATH}"
 alias tob="cd ${ICLOUD_PATH}/B"
 alias tocellar="cd ~/cellar"
 alias toconfig="cd ~/.config"
 alias todotfiles="cd ~/dotfiles"
-alias toproj="cd ~/proj"
-alias toicloud="cd ${ICLOUD_PATH}"
+alias toenv="cd ~/env"
+alias tofactory="cd ~/factory"
+alias togoods="cd ~/goods"
 
 # ------------------------------------------- PATH -------------------------------------------
 export PATH=/opt/homebrew/bin:$PATH # homebrew
@@ -144,3 +146,5 @@ export GOPATH=$HOME/go      # GOPATH, 即go的工作空间
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+. "$HOME/.local/bin/env"
